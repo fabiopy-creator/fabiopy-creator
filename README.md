@@ -33,5 +33,4 @@ Tenho 18 anos e estou construindo meu portfólio do zero. Foco em ciberseguranç
 
 ## 📬 Contato
 
-[![Instagram](https://img.shields.io/badge/@fabin0__0__0-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/fabin0_0_0/)
-[![Gmail](https://img.shields.io/badge/fabioalexandreibe@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:fabioalexandreibe@gmail.com)
+https://www.linkedin.com/in/fabio-alexandre-703022399/
