@@ -1,6 +1,6 @@
 # Olá, eu sou o Fabio Alexandre 👋
 
-Tenho 18 anos e estou construindo meu portfólio do zero. Foco em cibersegurança, automação com Python, inteligência artificial e interfaces web. Cada projeto aqui é um passo na minha jornada como desenvolvedor e futuro fundador de uma consultoria de segurança.
+Desenvolvedor Full Stack com foco em Segurança Aplicada (Security by Design), automação com Python e construção de APIs e sistemas web. Aqui reúno ferramentas de auditoria, backends em Java/Spring Boot e aplicações voltadas para resolver problemas reais com código limpo.
 
 ---
 
